@@ -1,0 +1,18 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
+# secrets (念のため)
+.env*
+*cred*
+*.pem
+*.key
+# 生成物・依存
+node_modules/
+__pycache__/
+*.pyc
+.code-review-graph/
+# Windows 予約名
+nul
